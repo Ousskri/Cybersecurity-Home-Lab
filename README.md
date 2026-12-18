@@ -1,2 +1,155 @@
-# SOC-Home-Lab
-Hands-on cybersecurity lab using Wazuh SIEM, Suricata IDS, Sysmon, threat detection and security monitoring.
+# Cybersecurity Home Lab | Blue Team, Red Team & Security Analysis
+
+## Project Overview
+
+This cybersecurity home lab is an ongoing hands-on project designed to develop practical skills in defensive security, offensive security, security analysis, penetration testing, threat detection, and incident response.
+
+The environment combines centralized security monitoring with controlled security testing, providing a practical platform for understanding attacker techniques, identifying vulnerabilities, investigating security events, and evaluating defensive controls.
+
+## Project Objectives
+
+- Design and deploy a virtualized cybersecurity environment.
+- Implement centralized security monitoring using SIEM and IDS technologies.
+- Perform authorized penetration testing and vulnerability assessments.
+- Analyze endpoint activity, security logs, and network traffic.
+- Develop and validate custom detection rules.
+- Investigate security incidents and potential false positives.
+- Map observed security events to the MITRE ATT&CK framework.
+- Practice incident response and remediation.
+- Document technical procedures, findings, and lessons learned.
+
+## Technologies
+
+| Technology | Purpose |
+|---|---|
+| Wazuh | SIEM and threat detection |
+| Suricata | Network intrusion detection |
+| Sysmon | Windows endpoint monitoring |
+| VirtualBox | Virtualization |
+| Ubuntu Server | Central security monitoring |
+| Windows 10 | Endpoint security monitoring |
+| Kali Linux | Offensive security testing |
+| Metasploitable 2 | Intentionally vulnerable target |
+| Nmap | Network reconnaissance |
+| tcpdump | Network traffic analysis |
+| MITRE ATT&CK | Adversary technique classification |
+| Filebeat | Security alert forwarding |
+| Chrony | Time synchronization |
+
+## Lab Architecture
+
+| Machine | Private IP | Role |
+|---|---|---|
+| Ubuntu SOC-Server | 10.10.10.30 | Central security monitoring |
+| Kali Linux | 10.10.10.10 | Offensive security testing |
+| Metasploitable 2 | 10.10.10.20 | Vulnerable target |
+| Windows Host | 192.168.56.1 | Endpoint monitoring |
+
+## Project Domains
+
+### Blue Team — Defensive Security
+
+- SIEM deployment and configuration
+- Endpoint security monitoring
+- Network intrusion detection
+- File Integrity Monitoring
+- Security alert analysis
+- Custom detection rule development
+
+### Red Team — Offensive Security
+
+- Network reconnaissance
+- Port scanning
+- Service enumeration
+- Vulnerability assessment
+- Authorized penetration testing
+- Controlled adversary simulations
+
+### Purple Team — Attack and Defense
+
+- Attack simulation and detection validation
+- Correlation of endpoint and network events
+- MITRE ATT&CK technique mapping
+- Detection rule improvement
+- Security control evaluation
+
+### Security Analysis and Incident Response
+
+- Security log analysis
+- Network packet analysis
+- False-positive investigation
+- Threat hunting
+- Incident investigation
+- Containment and remediation
+- Technical incident reporting
+
+## Project Roadmap
+
+| Phase | Status |
+|---|---|
+| Virtual infrastructure deployment | Completed |
+| Wazuh SIEM deployment | Completed |
+| Windows and Linux endpoint monitoring | Completed |
+| Sysmon integration | Completed |
+| Suricata IDS deployment | Completed |
+| File Integrity Monitoring | Completed |
+| Baseline detection engineering | Partially validated |
+| Network reconnaissance | Initial testing completed |
+| Vulnerability assessment | Planned |
+| Penetration testing | Planned |
+| Windows adversary simulation | Planned |
+| Advanced threat hunting | Planned |
+| Incident response exercises | Planned |
+
+## Validated Security Tests
+
+| Security Test | Result |
+|---|---|
+| Windows security event monitoring | Passed |
+| Sysmon process monitoring | Passed |
+| Linux authentication failure detection | Passed |
+| File creation detection | Passed |
+| File modification detection | Passed |
+| File deletion detection | Passed |
+| Custom FIM detection rules | Passed |
+| Network reconnaissance detection | Passed |
+| Suricata and Wazuh integration | Passed |
+| Metasploitable syslog integration | Partially validated |
+| Custom authentication correlation | Further validation required |
+| Custom high-severity IDS detection | Further validation required |
+
+## Project Documentation
+
+This repository will contain:
+
+- Network architecture diagrams
+- Virtual machine deployment guides
+- Security tool installation and configuration
+- Commands and technical explanations
+- Custom detection rules
+- Security testing methodologies
+- Sanitized screenshots and detection evidence
+- Vulnerability assessment reports
+- Penetration testing reports
+- Incident investigation reports
+- Troubleshooting and lessons learned
+
+## Security and Ethics
+
+All security exercises are restricted to personally owned or explicitly authorized systems. Penetration testing is conducted for educational purposes within controlled environments.
+
+Destructive testing and actual exploitation are reserved for disposable virtual machines. Credentials, private keys, public IP addresses, and sensitive personal information are excluded from public documentation.
+
+## Author
+
+**Oussama Krikrou**
+
+Cybersecurity Professional | Software Developer
+
+B.S. Cybersecurity and Information Assurance
+
+CompTIA CySA+ | Security+ | PenTest+ | Network+
+
+## Project Status
+
+Ongoing — continuously expanding through practical cybersecurity exercises, security analysis, offensive security testing, and defensive security improvements.
