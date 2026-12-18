@@ -131,13 +131,47 @@ The environment combines centralized security monitoring with controlled securit
 | [White Team](White-Team/README.md) | Governance, risk management, and security control assessment |
 | [Security Analysis](Security-Analysis/README.md) | Alert investigations and troubleshooting |
 | [Incident Response](Incident-Response/README.md) | Incident management and automated response |
+| [Security Configurations](Configurations/README.md) | Downloadable Wazuh and Suricata configuration files |
+## Downloadable Security Configurations
+
+This project provides reusable security configuration
+examples to support reproducibility and demonstrate
+practical cybersecurity implementation.
+
+| Configuration | Downloadable File |
+|---|---|
+| Custom Wazuh detection rules | [local_rules.xml](Configurations/Wazuh/local_rules.xml) |
+| Legacy syslog integration | [wazuh-syslog.xml](Configurations/Wazuh/wazuh-syslog.xml) |
+| Wazuh-Suricata integration | [wazuh-suricata.xml](Configurations/Wazuh/wazuh-suricata.xml) |
+| File Integrity Monitoring | [wazuh-fim.xml](Configurations/Wazuh/wazuh-fim.xml) |
+| Windows Sysmon integration | [wazuh-sysmon.xml](Configurations/Wazuh/wazuh-sysmon.xml) |
+| Suricata network monitoring | [suricata.yaml](Configurations/Suricata/suricata.yaml) |
+
+### Download Instructions
+
+To download the entire project:
+
+1. Click the green **Code** button.
+2. Select **Download ZIP**.
+3. Extract the archive.
+4. Navigate to the **Configurations** directory.
+
+Individual files can also be downloaded directly
+from their respective GitHub file pages.
+
+### Configuration Safety
+
+All provided configurations are sanitized examples
+intended for educational and authorized security testing.
+
+Configuration excerpts must be reviewed, adapted,
+and validated before deployment.
 
 ## Security and Ethics
 
 All security exercises are restricted to personally owned or explicitly authorized systems. Penetration testing is conducted for educational purposes within controlled environments.
 
-Destructive testing and actual exploitation are reserved for disposable virtual machines. Credentials, private keys, public IP addresses, and sensitive personal information are excluded from public documentation.
-
+Destructive testing and actual exploitation are reserved for disposable virtual machines. Credentials, private keys, public IP addresses, and sensitive personal information must be excluded from public documentation. Private lab IP addresses are included for educational purposes and reproducibility.
 ## Author
 
 **Oussama Krikrou**
