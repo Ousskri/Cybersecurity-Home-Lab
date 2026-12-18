@@ -31,3 +31,7 @@ The lab uses Oracle VirtualBox to provide a controlled environment for defensive
 - Authorized security testing only.
 
 Network isolation and port-forwarding settings require final verification before advanced penetration testing.
+
+## Network Architecture Diagram
+
+![Cybersecurity Home Lab Architecture](network-architecture.png)
