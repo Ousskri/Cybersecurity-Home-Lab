@@ -1,0 +1,18 @@
+<!--
+    Cybersecurity Home Lab
+    Wazuh-Sysmon Integration
+    Author: Ousskri
+
+    Wazuh Version: 4.14.11
+    Endpoint: Windows 10 Pro
+    Log Format: Windows Event Channel
+
+    Configuration excerpt:
+    Merge inside the existing ossec_config section
+    of the Windows Wazuh agent configuration.
+-->
+
+<localfile>
+  <location>Microsoft-Windows-Sysmon/Operational</location>
+  <log_format>eventchannel</log_format>
+</localfile>
