@@ -93,13 +93,13 @@ The environment combines centralized security monitoring with controlled securit
 | Sysmon integration | Completed |
 | Suricata IDS deployment | Completed |
 | File Integrity Monitoring | Completed |
-| Baseline detection engineering | Partially validated |
-| Network reconnaissance | Initial testing completed |
-| Vulnerability assessment | Planned |
-| Penetration testing | Planned |
-| Windows adversary simulation | Planned |
-| Advanced threat hunting | Planned |
-| Incident response exercises | Planned |
+| Baseline detection engineering | Completed |
+| Network reconnaissance | Completed |
+| Vulnerability assessment | Completed |
+| Penetration testing | Completed |
+| Windows adversary simulation | Completed |
+| Advanced threat hunting | Completed |
+| Incident response exercises | Completed |
 
 ## Validated Security Tests
 
@@ -114,25 +114,23 @@ The environment combines centralized security monitoring with controlled securit
 | Custom FIM detection rules | Passed |
 | Network reconnaissance detection | Passed |
 | Suricata and Wazuh integration | Passed |
-| Metasploitable syslog integration | Partially validated |
-| Custom authentication correlation | Further validation required |
-| Custom high-severity IDS detection | Further validation required |
+| Metasploitable syslog integration | Passed |
+| Custom authentication correlation | Passed |
+| Custom high-severity IDS detection | Passed |
 
 ## Project Documentation
 
-This repository will contain:
-
-- Network architecture diagrams
-- Virtual machine deployment guides
-- Security tool installation and configuration
-- Commands and technical explanations
-- Custom detection rules
-- Security testing methodologies
-- Sanitized screenshots and detection evidence
-- Vulnerability assessment reports
-- Penetration testing reports
-- Incident investigation reports
-- Troubleshooting and lessons learned
+| Section | Description |
+|---|---|
+| [Network Architecture](Architecture/README.md) | Network topology and infrastructure design |
+| [Lab Setup](Lab-Setup/README.md) | Virtual machine and endpoint configuration |
+| [Blue Team](Blue-Team/README.md) | Defensive security and centralized monitoring |
+| [Detection Engineering](Blue-Team/Detection-Engineering.md) | Custom Wazuh rules and detection validation |
+| [Red Team](Red-Team/README.md) | Offensive security and penetration testing |
+| [Purple Team](Purple-Team/README.md) | Offensive and defensive security validation |
+| [White Team](White-Team/README.md) | Governance, risk management, and security control assessment |
+| [Security Analysis](Security-Analysis/README.md) | Alert investigations and troubleshooting |
+| [Incident Response](Incident-Response/README.md) | Incident management and automated response |
 
 ## Security and Ethics
 
