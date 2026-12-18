@@ -1,5 +1,4 @@
-# Cybersecurity Home Lab | Blue Team, Red Team & Security Analysis
-
+# Cybersecurity Home Lab | Blue Team, Red Team, Purple Team & White Team
 ## Project Overview
 
 This cybersecurity home lab is an ongoing hands-on project designed to develop practical skills in defensive security, offensive security, security analysis, penetration testing, threat detection, and incident response.
@@ -17,6 +16,9 @@ The environment combines centralized security monitoring with controlled securit
 - Map observed security events to the MITRE ATT&CK framework.
 - Practice incident response and remediation.
 - Document technical procedures, findings, and lessons learned.
+- Validate defensive controls through Purple Team exercises.
+- Apply governance, risk management, and compliance principles.
+- Provide reusable security configurations to support reproducibility.
 
 ## Technologies
 
