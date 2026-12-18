@@ -1,0 +1,24 @@
+%YAML 1.1
+---
+
+# Cybersecurity Home Lab
+# Suricata Network Intrusion Detection
+# Author: Ousskri
+#
+# Suricata Version: 8.0.3
+# Environment: Ubuntu Security Server
+# Lab Network: 10.10.10.0/24
+# Monitoring Interface: enp0s9
+#
+# Configuration excerpt only.
+# Merge these settings into the existing suricata.yaml.
+# Do not replace the complete configuration file.
+
+vars:
+  address-groups:
+    HOME_NET: "[10.10.10.0/24]"
+    EXTERNAL_NET: "any"
+
+af-packet:
+  - interface: enp0s9
+    cluster-id: 99
