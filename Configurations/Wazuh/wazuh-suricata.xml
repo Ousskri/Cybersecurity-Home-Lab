@@ -1,0 +1,19 @@
+<!--
+    Cybersecurity Home Lab
+    Wazuh-Suricata Integration
+    Author: Ousskri
+
+    Wazuh Version: 4.14.11
+    Suricata Version: 8.0.3
+
+    Environment: Ubuntu Security Server
+    Log Format: JSON
+
+    Configuration excerpt:
+    Merge inside the existing ossec_config section.
+-->
+
+<localfile>
+  <log_format>json</log_format>
+  <location>/var/log/suricata/eve.json</location>
+</localfile>
