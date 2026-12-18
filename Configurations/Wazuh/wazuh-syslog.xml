@@ -1,0 +1,21 @@
+<!--
+    Cybersecurity Home Lab
+    Wazuh Legacy Syslog Integration
+    Author: Ousskri
+
+    Source: Metasploitable 2
+    Destination: Ubuntu Security Server
+    Protocol: UDP
+    Port: 514
+
+    Configuration excerpt:
+    Merge inside the existing ossec_config section.
+-->
+
+<remote>
+  <connection>syslog</connection>
+  <port>514</port>
+  <protocol>udp</protocol>
+  <allowed-ips>10.10.10.20</allowed-ips>
+  <local-ip>10.10.10.30</local-ip>
+</remote>
